@@ -1,6 +1,6 @@
 # Black Hole Simulation (SDL3)
 
-Une simulation 2D interactive de la déviation de la lumière par un trou noir (lentille gravitationnelle), développée en **C++** avec **SDL3**.
+Une simulation 2D de la déviation de la lumière par un trou noir (lentille gravitationnelle), développée en **C++** avec **SDL3**.
 
 ---
 
