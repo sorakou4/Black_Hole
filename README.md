@@ -18,8 +18,8 @@ Ce programme modélise la trajectoire de rayons lumineux traversant le champ gra
 
 Pour exécuter directement le projet sans le compiler (nécessite la DLL `SDL3.dll` au même endroit sous Windows) :
 
-1. Télécharge ou clone le dépôt.
-2. Lance l'exécutable **`Black Hole.exe`** (ou double-clique dessus).
+1. Télécharger ou cloner le dépôt.
+2. Lancer l'exécutable **`Black Hole.exe`**.
 
 ---
 
